@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+<script defer src="bundle.js"></script></head>
+<body>
+  <div class="container">
+    <h1>Weather App</h1>
+
+    <form id="search-form">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Enter city name or zip code"
+        required
+      />
+      <button type="submit">Search</button>
+      <button id="unit-toggle">°C / °F</button>
+    </form>
+
+    <div id="weather-result"></div>
+  </div>
+</body>
+
+</html>
